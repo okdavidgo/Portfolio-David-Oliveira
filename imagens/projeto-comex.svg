@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210" role="img" aria-label="Ilustração Comércio Exterior">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c2d48"/>
+      <stop offset="100%" stop-color="#145374"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="210" fill="url(#g2)"/>
+  <circle cx="200" cy="95" r="56" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <ellipse cx="200" cy="95" rx="26" ry="56" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="144" y1="95" x2="256" y2="95" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M154 68 Q200 82 246 68 M154 122 Q200 108 246 122" fill="none" stroke="#7dd3fc" stroke-width="1.8"/>
+  <circle cx="115" cy="95" r="6" fill="#fbbf24"/>
+  <circle cx="285" cy="95" r="6" fill="#34d399"/>
+  <path d="M123 95 H140 M260 95 H277" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="200" y="185" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" letter-spacing="1.5">COMÉRCIO EXTERIOR • SIMULADOR DE IMPORTAÇÃO</text>
+</svg>

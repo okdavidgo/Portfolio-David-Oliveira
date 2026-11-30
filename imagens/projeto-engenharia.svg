@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210" role="img" aria-label="Ilustração Engenharia Civil">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="210" fill="url(#g1)"/>
+  <g stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1">
+    <path d="M0 35 H400 M0 70 H400 M0 105 H400 M0 140 H400 M0 175 H400"/>
+    <path d="M50 0 V210 M100 0 V210 M150 0 V210 M200 0 V210 M250 0 V210 M300 0 V210 M350 0 V210"/>
+  </g>
+  <!-- Estrutura de cobertura e pilares -->
+  <polygon points="90,155 200,55 310,155" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="200" y1="55" x2="200" y2="155" stroke="#38bdf8" stroke-width="2.5"/>
+  <line x1="145" y1="105" x2="255" y2="105" stroke="#38bdf8" stroke-width="2.5"/>
+  <line x1="145" y1="105" x2="200" y2="155" stroke="#60a5fa" stroke-width="2"/>
+  <line x1="255" y1="105" x2="200" y2="155" stroke="#60a5fa" stroke-width="2"/>
+  <rect x="85" y="155" width="230" height="10" rx="3" fill="#38bdf8"/>
+  <text x="200" y="192" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" letter-spacing="1.5">DOC ENGENHARIA • CÁLCULO ESTRUTURAL</text>
+</svg>

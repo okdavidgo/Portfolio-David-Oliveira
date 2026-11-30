@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio profissional de David Vinicius de Oliveira Cardoso - Engenheiro Civil, Analista de Comércio Exterior e estudante de Análise e Desenvolvimento de Sistemas.">
+    <title>David Cardoso | Engenharia Civil, Comércio Exterior &amp; ADS</title>
+    <!-- Folha de estilos CSS3 pura (sem frameworks) -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <!-- ================= CABEÇALHO E MENU FIXO DE NAVEGAÇÃO ================= -->
+    <header class="cabecalho" id="topo">
+        <div class="container cabecalho-conteudo">
+            <a href="#sobre" class="logo" aria-label="Ir para o início">
+                <span class="logo-sigla">DC</span>
+                <span class="logo-texto">David Cardoso</span>
+            </a>
+
+            <!-- Botão de menu responsivo para dispositivos móveis -->
+            <button
+                type="button"
+                class="btn-menu-mobile"
+                id="btnMenuMobile"
+                aria-label="Abrir ou fechar menu de navegação"
+                aria-expanded="false"
+                aria-controls="menuPrincipal"
+            >
+                <span class="barra"></span>
+                <span class="barra"></span>
+                <span class="barra"></span>
+            </button>
+
+            <!-- Links obrigatórios visíveis em todas as seções -->
+            <nav class="navegacao" id="menuPrincipal" aria-label="Menu principal">
+                <ul class="menu-lista">
+                    <li><a href="#sobre" class="menu-link ativo">Sobre mim</a></li>
+                    <li><a href="#formacao" class="menu-link">Formação</a></li>
+                    <li><a href="#portfolio" class="menu-link">Portfólio</a></li>
+                    <li><a href="#contato" class="menu-link">Contato</a></li>
+                </ul>
+
+                <!-- Alternador de tema Claro / Escuro controlado por JavaScript -->
+                <button
+                    type="button"
+                    class="btn-tema"
+                    id="btnTema"
+                    aria-label="Alternar entre tema claro e escuro"
+                >
+                    <span id="iconeTema" aria-hidden="true">🌙</span>
+                    <span id="textoTema">Escuro</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= SEÇÃO 1: SOBRE MIM ================= -->
+        <section id="sobre" class="secao secao-destaque">
+            <div class="container sobre-grid">
+                <div class="sobre-texto">
+                    <span class="etiqueta">Cianorte – PR • Portfólio Profissional</span>
+                    <h1>David Vinicius de Oliveira Cardoso</h1>
+                    <p class="subtitulo">
+                        Engenheiro Civil (CREA-PR 168558-D) • Analista de Comércio Exterior • Graduando em ADS
+                    </p>
+                    <p>
+                        Sou profissional com atuação multidisciplinar na interseção entre
+                        <strong>Engenharia Civil</strong>, <strong>Comércio Exterior</strong> e
+                        <strong>Tecnologia da Informação</strong>. Atuo na gestão técnica de obras e
+                        projetos estruturais pela <em>DOC Engenharia</em>, na conformidade documental
+                        e regulatória de operações de importação em comércio exterior e no
+                        desenvolvimento de soluções digitais voltadas à automação e eficiência operacional.
+                    </p>
+                    <p>
+                        Acredito que o pensamento analítico da engenharia, somado às boas práticas
+                        de desenvolvimento de software, permite transformar processos complexos em
+                        fluxos previsíveis, auditáveis e escaláveis.
+                    </p>
+
+                    <div class="acoes-hero">
+                        <a href="#portfolio" class="btn btn-primario">Explorar Portfólio</a>
+                        <a href="#contato" class="btn btn-secundario">Entrar em Contato</a>
+                    </div>
+                </div>
+
+                <aside class="sobre-perfil" aria-label="Resumo pessoal e hobbies">
+                    <div class="cartao-perfil">
+                        <img
+                            src="imagens/avatar-david.svg"
+                            alt="Monograma DC - David Cardoso"
+                            class="avatar-img"
+                            width="200"
+                            height="200"
+                        >
+                        <h2>Hobbies &amp; Interesses</h2>
+                        <ul class="lista-hobbies">
+                            <li><strong>Treinamento de Força:</strong> rotina estruturada de musculação 5x por semana.</li>
+                            <li><strong>Ciclismo:</strong> deslocamentos diários e pedais urbanos/trilhas de mountain bike.</li>
+                            <li><strong>Hardware &amp; Linux:</strong> montagem, otimização de PCs e ambientes Linux.</li>
+                            <li><strong>Impressão 3D:</strong> modelagem CAD e prototipagem de peças funcionais.</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 2: FORMAÇÃO ================= -->
+        <section id="formacao" class="secao">
+            <div class="container">
+                <div class="secao-cabecalho">
+                    <span class="etiqueta">Trajetória Acadêmica</span>
+                    <h2>Formação, Cursos e Idiomas</h2>
+                    <p>Base técnica sólida em engenharia, comércio internacional e desenvolvimento de sistemas.</p>
+                </div>
+
+                <div class="formacao-grid">
+                    <!-- Graduação atual em TI -->
+                    <article class="cartao">
+                        <span class="badge-ano">Em andamento</span>
+                        <h3>Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)</h3>
+                        <p class="instituicao">Centro Universitário Internacional UNINTER</p>
+                        <p>
+                            Formação voltada ao ciclo completo de desenvolvimento de software:
+                            Engenharia de Software, Programação Web (HTML5, CSS3, JavaScript),
+                            Bancos de Dados, versionamento com Git, cultura DevOps e desenvolvimento mobile.
+                        </p>
+                    </article>
+
+                    <!-- Graduação em Engenharia -->
+                    <article class="cartao">
+                        <span class="badge-ano">Concluído • CREA-PR 168558-D</span>
+                        <h3>Bacharelado em Engenharia Civil</h3>
+                        <p class="instituicao">Formação Superior em Engenharia</p>
+                        <p>
+                            Atuação técnica especializada em projetos arquitetônicos, sistemas de
+                            coberturas metálicas e convencionais, reforço estrutural, laudos técnicos
+                            e gerenciamento executivo de obras civis.
+                        </p>
+                    </article>
+
+                    <!-- Cursos e qualificações -->
+                    <article class="cartao">
+                        <span class="badge-ano">Qualificações Técnicas</span>
+                        <h3>Cursos &amp; Competências Complementares</h3>
+                        <ul class="lista-topicos">
+                            <li>Modelagem BIM e projetos executivos em <strong>Autodesk Revit</strong>.</li>
+                            <li>Documentação aduaneira e <strong>compliance regulatório</strong> em importação de granéis líquidos.</li>
+                            <li>Versionamento de código com <strong>Git e GitHub</strong>.</li>
+                            <li>Administração de sistemas <strong>Windows e Linux</strong> (rotinas de terminal e segurança).</li>
+                        </ul>
+                    </article>
+
+                    <!-- Idiomas -->
+                    <article class="cartao">
+                        <span class="badge-ano">Comunicação</span>
+                        <h3>Idiomas</h3>
+                        <div class="idioma-item">
+                            <div class="idioma-topo">
+                                <span>Português</span>
+                                <span>Nativo</span>
+                            </div>
+                            <div class="barra-progresso" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                                <div class="barra-preenchimento" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="idioma-item">
+                            <div class="idioma-topo">
+                                <span>Inglês (Técnico / Comercial)</span>
+                                <span>Intermediário</span>
+                            </div>
+                            <div class="barra-progresso" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                <div class="barra-preenchimento" style="width: 70%;"></div>
+                            </div>
+                        </div>
+                        <p class="nota-idioma">
+                            Leitura fluente de documentações de software, manuais técnicos de engenharia
+                            e documentos internacionais de importação/exportação.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 3: PORTFÓLIO ================= -->
+        <section id="portfolio" class="secao secao-alternada">
+            <div class="container">
+                <div class="secao-cabecalho">
+                    <span class="etiqueta">Projetos &amp; Aplicações</span>
+                    <h2>Portfólio</h2>
+                    <p>
+                        Trabalhos práticos integrando engenharia, comércio exterior e programação web.
+                        Clique nos links para abrir as ferramentas funcionais ou ver os detalhes técnicos.
+                    </p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Projeto 1: Aplicação Web de Engenharia Civil -->
+                    <article class="cartao-projeto">
+                        <img src="imagens/projeto-engenharia.svg" alt="Calculadora de Estimativa de Obra - DOC Engenharia" class="projeto-thumb">
+                        <div class="projeto-corpo">
+                            <span class="tag-projeto">Engenharia Civil + Web</span>
+                            <h3>Estimador de Materiais e Custo de Obra</h3>
+                            <p>
+                                Ferramenta web desenvolvida em HTML5, CSS3 e JavaScript puro para apoiar
+                                levantamentos preliminares de área, volume de concreto e estimativa de custo por m².
+                            </p>
+                            <div class="projeto-acoes">
+                                <a href="projetos/calculadora-engenharia.html" class="btn btn-primario btn-pequeno">
+                                    Abrir Aplicação ↗
+                                </a>
+                                <button type="button" class="btn btn-secundario btn-pequeno btn-detalhes" data-projeto="engenharia">
+                                    Detalhes
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 2: Simulador de Comércio Exterior -->
+                    <article class="cartao-projeto">
+                        <img src="imagens/projeto-comex.svg" alt="Simulador de Custos de Importação" class="projeto-thumb">
+                        <div class="projeto-corpo">
+                            <span class="tag-projeto">Comércio Exterior + JS</span>
+                            <h3>Simulador de Valor Aduaneiro (CIF)</h3>
+                            <p>
+                                Aplicação interativa para composição rápida de valor aduaneiro (FOB + Frete + Seguro),
+                                conversão cambial e checklist documental de compliance na importação.
+                            </p>
+                            <div class="projeto-acoes">
+                                <a href="projetos/simulador-comex.html" class="btn btn-primario btn-pequeno">
+                                    Abrir Simulador ↗
+                                </a>
+                                <button type="button" class="btn btn-secundario btn-pequeno btn-detalhes" data-projeto="comex">
+                                    Detalhes
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 3: Engenharia & Prototipagem 3D -->
+                    <article class="cartao-projeto">
+                        <img src="imagens/projeto-3d.svg" alt="Protótipo de Suporte Articulado em Impressão 3D" class="projeto-thumb">
+                        <div class="projeto-corpo">
+                            <span class="tag-projeto">CAD &amp; Impressão 3D</span>
+                            <h3>Prototipagem Estrutural em Manufatura Aditiva</h3>
+                            <p>
+                                Dimensionamento, modelagem paramétrica e ensaio prático de carga de componentes
+                                mecânicos impressos em 3D, com protótipo estrutural testado até 67,3 kg.
+                            </p>
+                            <div class="projeto-acoes">
+                                <button type="button" class="btn btn-primario btn-pequeno btn-detalhes" data-projeto="impressao3d">
+                                    Ver Ficha Técnica
+                                </button>
+                                <a href="#contato" class="btn btn-secundario btn-pequeno btn-contato-assunto" data-assunto="Consultoria Técnica / Prototipagem 3D">
+                                    Solicitar Info
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 4: Este Portfólio Web -->
+                    <article class="cartao-projeto">
+                        <img src="imagens/projeto-web.svg" alt="Arquitetura Web Semântica em Código Puro" class="projeto-thumb">
+                        <div class="projeto-corpo">
+                            <span class="tag-projeto">ADS • UNINTER</span>
+                            <h3>Portfólio Web Responsivo (Código Puro)</h3>
+                            <p>
+                                Site institucional construído sem frameworks externos, utilizando HTML5 semântico,
+                                CSS Grid/Flexbox, alternância de tema com persistência e validação de formulário em JS.
+                            </p>
+                            <div class="projeto-acoes">
+                                <button type="button" class="btn btn-primario btn-pequeno btn-detalhes" data-projeto="portfolioWeb">
+                                    Arquitetura
+                                </button>
+                                <a href="#sobre" class="btn btn-secundario btn-pequeno">
+                                    Voltar ao Topo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 4: CONTATO ================= -->
+        <section id="contato" class="secao">
+            <div class="container contato-grid">
+                <div class="contato-info">
+                    <span class="etiqueta">Fale Comigo</span>
+                    <h2>Contato</h2>
+                    <p>
+                        Disponível para projetos de Engenharia Civil, demandas técnicas em Comércio Exterior
+                        e oportunidades em Análise e Desenvolvimento de Sistemas.
+                    </p>
+                    <ul class="lista-contato">
+                        <li><strong>Localização:</strong> Cianorte, Paraná – Brasil</li>
+                        <li><strong>Registro Profissional:</strong> CREA-PR 168558-D (DOC Engenharia)</li>
+                        <li><strong>Formação em Curso:</strong> ADS – UNINTER</li>
+                    </ul>
+                </div>
+
+                <!-- Formulário com validação obrigatória feita via JavaScript puro (novalidate desativa pop-up nativo para mostrar validação customizada) -->
+                <form id="formContato" class="formulario-contato" novalidate>
+                    <div class="campo-grupo">
+                        <label for="nome">Nome completo <span class="obrigatorio">*</span></label>
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Digite seu nome completo"
+                            autocomplete="name"
+                            required
+                        >
+                        <small class="mensagem-erro" id="erroNome" aria-live="polite"></small>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="email">E-mail <span class="obrigatorio">*</span></label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="exemplo@dominio.com"
+                            autocomplete="email"
+                            required
+                        >
+                        <small class="mensagem-erro" id="erroEmail" aria-live="polite"></small>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="mensagem">Mensagem <span class="obrigatorio">*</span></label>
+                        <textarea
+                            id="mensagem"
+                            name="mensagem"
+                            rows="5"
+                            placeholder="Descreva sua necessidade, projeto ou proposta..."
+                            required
+                        ></textarea>
+                        <small class="mensagem-erro" id="erroMensagem" aria-live="polite"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primario btn-bloco">
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= RODAPÉ ================= -->
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <p>&copy; <span id="anoAtual">2026</span> David Vinicius de Oliveira Cardoso. Todos os direitos reservados.</p>
+            <p class="rodape-detalhe">Desenvolvido com HTML5, CSS3 e JavaScript puro • UNINTER</p>
+        </div>
+    </footer>
+
+    <!-- ================= MODAL REUTILIZÁVEL (CONFIRMAÇÃO DE ENVIO E DETALHES) ================= -->
+    <div class="modal-overlay" id="modalOverlay" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+        <div class="modal-caixa">
+            <button type="button" class="modal-fechar" id="btnFecharModal" aria-label="Fechar janela">&times;</button>
+            <h3 id="modalTitulo">Título do Modal</h3>
+            <div id="modalCorpo" class="modal-corpo"></div>
+            <div class="modal-rodape">
+                <button type="button" class="btn btn-primario btn-pequeno" id="btnOkModal">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script JavaScript puro (sem frameworks ou bibliotecas externas) -->
+    <script src="js/script.js"></script>
+</body>
+</html>

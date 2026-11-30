@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210" role="img" aria-label="Ilustração Desenvolvimento Web">
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="210" fill="url(#g4)"/>
+  <rect x="75" y="34" width="250" height="126" rx="10" fill="#020617" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="93" cy="49" r="4" fill="#ef4444"/>
+  <circle cx="107" cy="49" r="4" fill="#f59e0b"/>
+  <circle cx="121" cy="49" r="4" fill="#22c55e"/>
+  <line x1="75" y1="62" x2="325" y2="62" stroke="#1e293b" stroke-width="2"/>
+  <text x="95" y="92" font-family="Consolas, monospace" font-size="14" fill="#38bdf8">&lt;html lang="pt-BR"&gt;</text>
+  <text x="110" y="116" font-family="Consolas, monospace" font-size="14" fill="#a7f3d0">HTML5 + CSS3 + JS</text>
+  <text x="95" y="140" font-family="Consolas, monospace" font-size="14" fill="#38bdf8">&lt;/html&gt;</text>
+  <text x="200" y="188" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" letter-spacing="1.5">DESENVOLVIMENTO WEB • CÓDIGO PURO</text>
+</svg>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estimador de Obra | Portfólio David Cardoso</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <style>
+        .app-box { max-width: 680px; margin: 2.5rem auto; }
+        .resultado-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        .metrica {
+            background-color: var(--cor-fundo-alt);
+            border: 1px solid var(--cor-borda);
+            border-radius: 10px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .metrica span { display: block; font-size: 0.82rem; color: var(--cor-texto-suave); }
+        .metrica strong { font-size: 1.35rem; color: var(--cor-primaria); }
+    </style>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo">
+            <a href="../index.html#portfolio" class="logo">
+                <span class="logo-sigla">DC</span>
+                <span class="logo-texto">Voltar ao Portfólio</span>
+            </a>
+            <nav class="navegacao">
+                <ul class="menu-lista">
+                    <li><a href="../index.html#sobre" class="menu-link">Sobre mim</a></li>
+                    <li><a href="../index.html#formacao" class="menu-link">Formação</a></li>
+                    <li><a href="../index.html#portfolio" class="menu-link ativo">Portfólio</a></li>
+                    <li><a href="../index.html#contato" class="menu-link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container app-box">
+        <section class="cartao">
+            <span class="etiqueta">DOC Engenharia • Ferramenta Interativa</span>
+            <h1 style="margin: 0.4rem 0 0.6rem;">Estimador Preliminar de Laje / Piso</h1>
+            <p style="margin-bottom: 1.5rem;">
+                Calcule área total, volume estimado de concreto (com 10% de margem técnica de perda) e previsão de custo.
+            </p>
+
+            <form id="formObra">
+                <div class="campo-grupo">
+                    <label for="largura">Largura (metros)</label>
+                    <input type="number" id="largura" step="0.1" min="0.5" value="6" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="comprimento">Comprimento (metros)</label>
+                    <input type="number" id="comprimento" step="0.1" min="0.5" value="8" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="espessura">Espessura da camada (cm)</label>
+                    <input type="number" id="espessura" step="1" min="5" value="12" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="custoM3">Custo estimado do concreto (R$ / m³)</label>
+                    <input type="number" id="custoM3" step="10" min="100" value="480" required>
+                </div>
+                <button type="submit" class="btn btn-primario btn-bloco">Calcular Estimativa</button>
+            </form>
+
+            <div class="resultado-grid" id="resultadoObra">
+                <div class="metrica"><span>Área Total</span><strong id="resArea">48,00 m²</strong></div>
+                <div class="metrica"><span>Volume (+10% perda)</span><strong id="resVolume">6,34 m³</strong></div>
+                <div class="metrica"><span>Custo Estimado</span><strong id="resCusto">R$ 3.041,28</strong></div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Restaura tema escuro se estiver ativo na página principal
+        if (localStorage.getItem("temaPortfolioDavid") === "escuro") {
+            document.body.classList.add("tema-escuro");
+        }
+
+        document.getElementById("formObra").addEventListener("submit", (e) => {
+            e.preventDefault();
+            const largura = parseFloat(document.getElementById("largura").value) || 0;
+            const comprimento = parseFloat(document.getElementById("comprimento").value) || 0;
+            const espessuraM = (parseFloat(document.getElementById("espessura").value) || 0) / 100;
+            const custoM3 = parseFloat(document.getElementById("custoM3").value) || 0;
+
+            const area = largura * comprimento;
+            const volumeComPerda = area * espessuraM * 1.10;
+            const custoTotal = volumeComPerda * custoM3;
+
+            document.getElementById("resArea").textContent = `${area.toFixed(2).replace(".", ",")} m²`;
+            document.getElementById("resVolume").textContent = `${volumeComPerda.toFixed(2).replace(".", ",")} m³`;
+            document.getElementById("resCusto").textContent = custoTotal.toLocaleString("pt-BR", {
+                style: "currency",
+                currency: "BRL"
+            });
+        });
+    </script>
+</body>
+</html>

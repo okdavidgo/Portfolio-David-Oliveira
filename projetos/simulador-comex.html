@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador CIF Comex | Portfólio David Cardoso</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+    <style>
+        .app-box { max-width: 680px; margin: 2.5rem auto; }
+        .resultado-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        .metrica {
+            background-color: var(--cor-fundo-alt);
+            border: 1px solid var(--cor-borda);
+            border-radius: 10px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .metrica span { display: block; font-size: 0.82rem; color: var(--cor-texto-suave); }
+        .metrica strong { font-size: 1.35rem; color: var(--cor-primaria); }
+    </style>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo">
+            <a href="../index.html#portfolio" class="logo">
+                <span class="logo-sigla">DC</span>
+                <span class="logo-texto">Voltar ao Portfólio</span>
+            </a>
+            <nav class="navegacao">
+                <ul class="menu-lista">
+                    <li><a href="../index.html#sobre" class="menu-link">Sobre mim</a></li>
+                    <li><a href="../index.html#formacao" class="menu-link">Formação</a></li>
+                    <li><a href="../index.html#portfolio" class="menu-link ativo">Portfólio</a></li>
+                    <li><a href="../index.html#contato" class="menu-link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container app-box">
+        <section class="cartao">
+            <span class="etiqueta">Comércio Exterior • Ferramenta Interativa</span>
+            <h1 style="margin: 0.4rem 0 0.6rem;">Simulador de Valor Aduaneiro (CIF)</h1>
+            <p style="margin-bottom: 1.5rem;">
+                Calcule a base de valor aduaneiro em dólar (USD) e a conversão imediata para reais (BRL).
+            </p>
+
+            <form id="formComex">
+                <div class="campo-grupo">
+                    <label for="fob">Valor da Mercadoria — FOB (USD)</label>
+                    <input type="number" id="fob" step="0.01" min="0" value="25000" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="frete">Frete Internacional (USD)</label>
+                    <input type="number" id="frete" step="0.01" min="0" value="3200" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="seguro">Seguro Internacional (USD)</label>
+                    <input type="number" id="seguro" step="0.01" min="0" value="450" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="cambio">Taxa de Câmbio PTAX (R$ / USD)</label>
+                    <input type="number" id="cambio" step="0.01" min="0.1" value="5.75" required>
+                </div>
+                <button type="submit" class="btn btn-primario btn-bloco">Calcular Valor Aduaneiro</button>
+            </form>
+
+            <div class="resultado-grid">
+                <div class="metrica"><span>Valor Aduaneiro (USD)</span><strong id="resUsd">US$ 28.650,00</strong></div>
+                <div class="metrica"><span>Valor Aduaneiro (BRL)</span><strong id="resBrl">R$ 164.737,50</strong></div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        if (localStorage.getItem("temaPortfolioDavid") === "escuro") {
+            document.body.classList.add("tema-escuro");
+        }
+
+        document.getElementById("formComex").addEventListener("submit", (e) => {
+            e.preventDefault();
+            const fob = parseFloat(document.getElementById("fob").value) || 0;
+            const frete = parseFloat(document.getElementById("frete").value) || 0;
+            const seguro = parseFloat(document.getElementById("seguro").value) || 0;
+            const cambio = parseFloat(document.getElementById("cambio").value) || 0;
+
+            const cifUsd = fob + frete + seguro;
+            const cifBrl = cifUsd * cambio;
+
+            document.getElementById("resUsd").textContent = cifUsd.toLocaleString("pt-BR", {
+                style: "currency",
+                currency: "USD"
+            });
+            document.getElementById("resBrl").textContent = cifBrl.toLocaleString("pt-BR", {
+                style: "currency",
+                currency: "BRL"
+            });
+        });
+    </script>
+</body>
+</html>

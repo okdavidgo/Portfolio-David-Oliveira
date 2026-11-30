@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210" role="img" aria-label="Ilustração Prototipagem 3D">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="210" fill="url(#g3)"/>
+  <!-- Cubo isometrico CAD -->
+  <polygon points="200,38 265,72 200,106 135,72" fill="#818cf8" fill-opacity="0.35" stroke="#a5b4fc" stroke-width="2.5"/>
+  <polygon points="135,72 200,106 200,162 135,128" fill="#6366f1" fill-opacity="0.35" stroke="#a5b4fc" stroke-width="2.5"/>
+  <polygon points="265,72 200,106 200,162 265,128" fill="#4f46e5" fill-opacity="0.5" stroke="#a5b4fc" stroke-width="2.5"/>
+  <text x="200" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#e0e7ff" letter-spacing="1.5">CAD &amp; MANUFATURA ADITIVA • 67,3 KG TESTE</text>
+</svg>
